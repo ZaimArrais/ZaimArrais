@@ -1,10 +1,13 @@
 <div align="center">
 
-# Hello!
+<img align="center" width="1050" src="https://i.redd.it/fisnfas5ip7c1.gif" />
 
-<img align="center" width="1920" src="https://i.redd.it/fisnfas5ip7c1.gif" />
+</div>
 
-
+---
+<div align ="center">
+  <h1>Hello!</h1>
+<p>I like making stuff XO</p>
 </div>
 
 # 💻 Tech Stack
